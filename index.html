@@ -4,17 +4,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Krisi Jain, Data Engineer</title>
+  <meta property="og:title" content="Krisi Jain, Data Engineer">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://krisijain.github.io/">
+  <meta property="og:image" content="https://krisijain.github.io/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23ff8fb8' stroke='%230a8a5f' stroke-width='5'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&display=swap">
   <style>
     body { max-width: 1000px; margin: 0 auto; padding: 36px 24px; color: #0b241c; font: 20px/1.55 Figtree, sans-serif; }
     h1, h2 { margin: 0; font-family: 'Young Serif', serif; font-weight: 400; line-height: 1.15; }
-    h1 { font-size: clamp(52px, 8vw, 80px); }
+    h1 { flex-grow: 1; font-size: clamp(32px, 10vw, 64px); }
     h2 { font-size: 32px; }
     p { max-width: 36em; margin: 10px 0; }
     a { color: #08714e; font-weight: 600; text-underline-offset: 4px; }
     button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
     .green { color: #08714e; font-weight: 600; }
 
+    header { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 10px; }
+    header a { display: flex; align-items: center; gap: 8px; padding: 8px 14px; border: 2px solid #cfe3da; border-radius: 8px; color: inherit; font-size: 17px; text-decoration: none; }
+    header a:hover { border-color: #08714e; color: #08714e; }
+    header svg { width: 19px; fill: #08714e; }
     nav { display: flex; flex-wrap: wrap; gap: 0 32px; margin: 28px 0 40px; border-bottom: 2px solid #cfe3da; }
     nav button { padding: 10px 0; font-weight: 600; }
     nav [aria-pressed=true] { color: #08714e; box-shadow: inset 0 -4px #08714e; }
@@ -24,18 +34,21 @@
     .line button { position: relative; align-self: start; padding-right: 10px; font-size: 18px; line-height: 1.3; }
     .line button::before { content: ''; display: block; box-sizing: border-box; width: 26px; height: 26px; margin-bottom: 6px; border: 4px solid #0a8a5f; border-radius: 50%; background: #fff; }
     .line [aria-pressed=true] { font-weight: 600; }
-    .line [aria-pressed=true]::before { background: #ff8fb8; }
+    .line button:hover::before, .line [aria-pressed=true]::before { background: #ff8fb8; }
 
     .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 36px 56px; }
     .two h2 { font-size: 27px; }
     dl { display: grid; grid-template-columns: 260px 1fr; gap: 18px 24px; margin: 0; }
     dt { font-weight: 600; }
     dd { margin: 0; }
+    section { scroll-margin-top: 400px; }
     [hidden] { display: none; }
 
     @media (max-width: 600px) {
       body { padding: 32px 20px; }
-      nav { gap: 0 22px; }
+      h1 { width: 100%; }
+      header a { padding: 8px 10px; }
+      nav { justify-content: space-between; gap: 0 10px; font-size: 16px; }
       .line button { font-size: 16px; }
       dl { grid-template-columns: 1fr; gap: 0; }
       dd { margin-bottom: 18px; }
@@ -44,7 +57,12 @@
 </head>
 <body>
 
-  <h1>Hi, I'm Krisi Jain</h1>
+  <header>
+    <h1>Hi, I’m Krisi Jain</h1>
+    <a href="mailto:krisijain17@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1.2 2 7.3 6.1a1 1 0 0 0 1 0L19.8 7H4.2ZM4 8.7V18h16V8.7l-6.9 5.7a3 3 0 0 1-3.2 0L4 8.7Z"/></svg>Email</a>
+    <a href="https://github.com/krisijain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.7.5.7 5.6.7 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.2.5-2.3 1.1-3.1-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3 1.1a10.5 10.5 0 0 1 5.6 0c2.1-1.4 3-1.1 3-1.1.6 1.6.2 2.8.1 3.1.7.8 1.1 1.8 1.1 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.6 7.9-5.9 7.9-11C23.3 5.6 18.3.5 12 .5Z"/></svg>GitHub</a>
+    <a href="https://linkedin.com/in/krisi-jain"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.2V9h3.5v1.6h.1c.5-.9 1.7-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7 20.4H3.5V9H7v11.4Z"/></svg>LinkedIn</a>
+  </header>
 
   <!-- Each button shows the block whose id matches its value -->
   <nav>
@@ -53,7 +71,6 @@
     <button value="skills" aria-pressed="false">Skills</button>
     <button value="certificates" aria-pressed="false">Certificates</button>
     <button value="education" aria-pressed="false">Education</button>
-    <button value="contact" aria-pressed="false">Contact</button>
   </nav>
 
   <section id="work">
@@ -94,7 +111,7 @@
   <section id="projects" class="two" hidden>
     <div>
       <h2>GitHub Events, Analyzer + Copilot</h2>
-      <p>Turns public GitHub activity into something queryable. It's a lakehouse that cleans and aggregates real event data from GH Archive, plus a chat agent that explains the pipeline itself.</p>
+      <p>Turns public GitHub activity into something queryable. It’s a lakehouse that cleans and aggregates real event data from GH Archive, plus a chat agent that explains the pipeline itself.</p>
       <p><b>PySpark, dbt, Databricks</b></p>
       <a href="https://github.com/krisijain/github-events-copilot">See the code on GitHub</a>
     </div>
@@ -108,43 +125,48 @@
 
   <section id="skills" hidden>
     <dl>
-      <dt>Languages</dt><dd>Python (Pandas, NumPy), SQL</dd>
+      <dt>Languages</dt><dd>Python (Pandas, NumPy, Streamlit), SQL</dd>
       <dt>Data engineering</dt><dd>Apache Spark (PySpark), Apache Kafka, dbt, Delta Lake, medallion architecture, ETL/ELT, data modeling, data warehousing</dd>
       <dt>Cloud</dt><dd>AWS, GCP, Databricks</dd>
-      <dt>Orchestration and DevOps</dt><dd>Airflow, Terraform, Git, GitHub, GitHub Actions, CI/CD, Jenkins, Jira, Streamlit</dd>
+      <dt>Orchestration and DevOps</dt><dd>Airflow, Terraform, Git, GitHub, GitHub Actions, CI/CD, Jenkins, Jira</dd>
     </dl>
   </section>
 
   <section id="certificates" hidden>
-    <h2>SQL, HackerRank</h2>
-    <p><a href="https://www.hackerrank.com/certificates/66ec9551acb0">Basic certificate</a></p>
-    <p><a href="https://www.hackerrank.com/certificates/ea25ae4ddad1">Intermediate certificate</a></p>
-    <p><a href="https://www.hackerrank.com/certificates/c4a18f161a19">Advanced certificate</a></p>
+    <h2>SQL (Advanced)</h2>
+    <p class="green">HackerRank</p>
+    <p><a href="https://www.hackerrank.com/certificates/c4a18f161a19">View certificate</a></p>
   </section>
 
   <section id="education" hidden>
     <h2>Bachelor of Science in Mathematics</h2>
     <p class="green">2019 to 2022</p>
-    <p>St. Xavier's College, Mumbai</p>
-  </section>
-
-  <section id="contact" hidden>
-    <h2>Let's talk</h2>
-    <p>Always happy to connect, exchange ideas, and chat about data, careers, technology, or anything in between.</p>
-    <p><a href="mailto:krisijain17@gmail.com">krisijain17@gmail.com</a></p>
-    <p><a href="https://github.com/krisijain">GitHub</a></p>
-    <p><a href="https://linkedin.com/in/krisi-jain">LinkedIn</a></p>
+    <p>St. Xavier’s College, Mumbai</p>
   </section>
 
   <script>
-    document.querySelectorAll('button').forEach((clicked) => {
-      clicked.onclick = () => {
-        for (const button of clicked.parentElement.querySelectorAll('button')) {
-          button.setAttribute('aria-pressed', button === clicked);
-          document.getElementById(button.value).hidden = button !== clicked;
-        }
+    const menu = [...document.querySelectorAll('nav button')];
+
+    function show(clicked) {
+      for (const button of clicked.parentElement.querySelectorAll('button')) {
+        button.setAttribute('aria-pressed', button === clicked);
+        document.getElementById(button.value).hidden = button !== clicked;
+      }
+    }
+
+    // Open the section named in the address, or Work if there is none
+    function showFromAddress() {
+      show(menu.find((button) => '#' + button.value === location.hash) || menu[0]);
+    }
+
+    document.querySelectorAll('button').forEach((button) => {
+      button.onclick = () => {
+        show(button);
+        if (menu.includes(button)) history.pushState(null, '', '#' + button.value);
       };
     });
+    window.onpopstate = showFromAddress;
+    showFromAddress();
   </script>
 </body>
 </html>
