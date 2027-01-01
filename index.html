@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Krisi Jain, Data Engineer</title>
+  <title>Krisi Jain</title>
   <meta property="og:title" content="Krisi Jain">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://krisijain.github.io/">
@@ -25,6 +25,8 @@
     header a { display: flex; align-items: center; gap: 8px; padding: 8px 14px; border: 2px solid #cfe3da; border-radius: 8px; color: inherit; font-size: 17px; text-decoration: none; }
     header a:hover { border-color: #08714e; color: #08714e; }
     header svg { width: 19px; fill: #08714e; }
+    .tech { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+    .tech span { padding: 4px 12px; border-radius: 6px; background: #e3f1ea; font-size: 17px; font-weight: 600; }
     nav { display: flex; flex-wrap: wrap; gap: 0 32px; margin: 28px 0 40px; border-bottom: 2px solid #cfe3da; }
     nav button { padding: 10px 0; font-weight: 600; }
     nav [aria-pressed=true] { color: #08714e; box-shadow: inset 0 -4px #08714e; }
@@ -84,27 +86,27 @@
 
     <div id="analyst" hidden>
       <h2>Analyst, Data Engineering</h2>
-      <p class="green">PwC India, August 2022 to March 2024</p>
+      <p><span class="green">Aug 2022 - Mar 2024</span><br><b>PwC India</b></p>
       <p>Contributed to a low-code data integration platform, building core pipeline components that enabled users to create and manage ETL workflows through a visual interface.</p>
-      <p><b>Python, SQL</b></p>
+      <p class="tech"><span>Python</span> <span>SQL</span></p>
     </div>
     <div id="senior" hidden>
       <h2>Senior Analyst, Data Engineering</h2>
-      <p class="green">PwC India, April 2024 to March 2025</p>
+      <p><span class="green">Apr 2024 - Mar 2025</span><br><b>PwC India</b></p>
       <p>Developed data pipelines for a cloud cost optimisation platform, analysing large-scale compute usage data to identify efficiency opportunities and support informed infrastructure decisions.</p>
-      <p><b>Python, SQL</b></p>
+      <p class="tech"><span>Python</span> <span>SQL</span></p>
     </div>
     <div id="associate" hidden>
       <h2>Associate, Data Engineering</h2>
-      <p class="green">PwC India, April 2025 to April 2026</p>
+      <p><span class="green">Apr 2025 - Apr 2026</span><br><b>PwC India</b></p>
       <p>Built and maintained real-time and batch pipelines processing 1M+ customer consent records for a centralised marketing permissions platform, ensuring accurate opt-in and opt-out tracking across systems at scale.</p>
-      <p><b>Python, SQL, AWS, PySpark, Azure Databricks</b></p>
+      <p class="tech"><span>Python</span> <span>SQL</span> <span>AWS</span> <span>PySpark</span> <span>Azure Databricks</span></p>
     </div>
     <div id="alta">
       <h2>Data Engineer</h2>
-      <p class="green">Alta Alternative Investments, September 2026 to now</p>
+      <p><span class="green">Sep 2026 - Present</span><br><b>Alta Alternative Investments</b></p>
       <p>Building pipelines for the analytics warehouse, with Terraform and GitHub Actions for infrastructure and CI, and integrating third-party vendor data feeds.</p>
-      <p><b>dbt, Airflow, Terraform, GitHub Actions</b></p>
+      <p class="tech"><span>dbt</span> <span>Airflow</span> <span>Terraform</span> <span>GitHub Actions</span></p>
     </div>
   </section>
 
@@ -112,13 +114,13 @@
     <div>
       <h2>GitHub Events, Analyzer + Copilot</h2>
       <p>Turns public GitHub activity into something queryable. It’s a lakehouse that cleans and aggregates real event data from GH Archive, plus a chat agent that explains the pipeline itself.</p>
-      <p><b>PySpark, dbt, Databricks</b></p>
+      <p class="tech"><span>PySpark</span> <span>dbt</span> <span>Databricks</span></p>
       <a href="https://github.com/krisijain/github-events-copilot">See the code on GitHub</a>
     </div>
     <div>
       <h2>NYT Article Pipeline</h2>
       <p>Fetches articles from the NYT Article Search API, cleans and validates them, and writes analysis-ready CSV files. Built to practise pagination, rate limits, retries and deduplication on a real, messy public API.</p>
-      <p><b>Python, Pandas, REST API</b></p>
+      <p class="tech"><span>Python</span> <span>Pandas</span> <span>REST API</span></p>
       <a href="https://github.com/krisijain/nyt-article-pipeline">See the code on GitHub</a>
     </div>
   </section>
@@ -140,7 +142,7 @@
 
   <section id="education" hidden>
     <h2>Bachelor of Science in Mathematics</h2>
-    <p class="green">2019 to 2022</p>
+    <p class="green">Jun 2019 - Apr 2022</p>
     <p>St. Xavier’s College, Mumbai</p>
   </section>
 
